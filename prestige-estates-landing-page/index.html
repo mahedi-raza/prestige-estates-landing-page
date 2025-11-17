@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en" data-layout="luxury-grid" data-theme="navy-white" data-modules="hero,features,stats,properties,testimonials,cta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Estates - Luxury Real Estate & Premium Properties</title>
+    <meta name="description" content="Discover exceptional luxury properties with Prestige Estates. Premium real estate services, exclusive listings, and personalized property solutions for discerning clients.">
+    <meta property="og:title" content="Prestige Estates - Luxury Real Estate & Premium Properties">
+    <meta property="og:description" content="Discover exceptional luxury properties with Prestige Estates. Premium real estate services, exclusive listings, and personalized property solutions for discerning clients.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prestigeestates.com">
+    <meta property="og:image" content="https://prestigeestates.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prestige Estates - Luxury Real Estate & Premium Properties">
+    <meta name="twitter:description" content="Discover exceptional luxury properties with Prestige Estates. Premium real estate services, exclusive listings, and personalized property solutions for discerning clients.">
+    <link rel="canonical" href="https://prestigeestates.com">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy': '#1e3a8a',
+                        'navy-dark': '#1e40af',
+                        'navy-light': '#3b82f6',
+                        'navy-accent': '#60a5fa',
+                        'cream': '#fefce8',
+                        'pearl': '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .navy-glow:hover { box-shadow: 0 0 30px rgba(30, 58, 138, 0.4); }
+        .white-glow:hover { box-shadow: 0 0 30px rgba(255, 255, 255, 0.3); }
+        .gradient-navy { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .gradient-light { background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); }
+        .glass-effect { backdrop-filter: blur(20px); background: rgba(30, 58, 138, 0.9); }
+        .floating-card { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        .text-gradient { background: linear-gradient(135deg, #1e3a8a, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-8px) scale(1.02); }
+        .luxury-shadow { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(30, 58, 138, 0.1); }
+        .elegant-shadow { box-shadow: 0 20px 40px -12px rgba(30, 58, 138, 0.15), 0 8px 16px -8px rgba(30, 58, 138, 0.1); }
+        .modern-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%); }
+        .light-gradient { background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%); }
+        .reveal-animation { opacity: 0; transform: translateY(30px); animation: reveal 0.8s ease-out forwards; }
+        @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+        .stagger-1 { animation-delay: 0.1s; }
+        .stagger-2 { animation-delay: 0.2s; }
+        .stagger-3 { animation-delay: 0.3s; }
+        .premium-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border: 1px solid rgba(30, 58, 138, 0.1); }
+        .navy-card { background: rgba(30, 58, 138, 0.95); backdrop-filter: blur(10px); }
+        .modern-border { border: 2px solid transparent; background: linear-gradient(white, white) padding-box, linear-gradient(135deg, #1e3a8a, #60a5fa) border-box; }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Prestige Estates",
+        "description": "Luxury real estate services and premium property solutions",
+        "url": "https://prestigeestates.com",
+        "telephone": "+1-555-PRESTIGE",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Luxury Avenue",
+            "addressLocality": "Beverly Hills",
+            "addressRegion": "CA",
+            "postalCode": "90210"
+        }
+    }
+    </script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+    <header class="bg-white/95 backdrop-blur-sm border-b border-navy/10 sticky top-0 z-50 luxury-shadow">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 gradient-navy rounded-xl flex items-center justify-center elegant-shadow">
+                        <i data-lucide="crown" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">Prestige Estates</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#properties" class="text-gray-700 hover:text-navy transition-colors font-medium">Properties</a>
+                    <a href="#services" class="text-gray-700 hover:text-navy transition-colors font-medium">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-navy transition-colors font-medium">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-navy transition-colors font-medium">Contact</a>
+                    <button class="gradient-navy text-white px-6 py-2 rounded-lg font-semibold navy-glow transition-all duration-300 hover:scale-105">
+                        Schedule Viewing
+                    </button>
+                </div>
+                <button class="md:hidden text-gray-700">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="relative min-h-screen flex items-center bg-gradient-to-br from-navy via-navy-dark to-navy-light overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy/90 to-transparent z-10"></div>
+            <div class="relative w-full" style="padding-top:56.25%">
+                <img src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/hero/c2061d0653_0.png" 
+                     alt="Luxury modern mansion with pool at sunset" 
+                     class="absolute inset-0 w-full h-full object-cover block rounded-lg"
+                     width="1920" height="1080" loading="eager" decoding="async"
+                     style="aspect-ratio:1920/1080;">
+            </div>
+            <div class="absolute inset-0 z-20 flex items-center">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                    <div class="max-w-3xl">
+                        <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                            Exceptional <span class="text-navy-accent">Luxury</span> Properties
+                        </h1>
+                        <p class="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
+                            Discover extraordinary homes and investment opportunities with our exclusive portfolio of premium real estate.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button class="bg-white text-navy px-8 py-4 rounded-lg font-semibold text-lg white-glow transition-all duration-300 hover:bg-gray-50 hover:scale-105">
+                                Explore Properties
+                            </button>
+                            <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-navy transition-all duration-300">
+                                Book Consultation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-navy mb-2">500+</div>
+                        <div class="text-gray-600">Properties Sold</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-navy mb-2">$2.5B</div>
+                        <div class="text-gray-600">Total Sales Volume</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-navy mb-2">15+</div>
+                        <div class="text-gray-600">Years Experience</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-navy mb-2">98%</div>
+                        <div class="text-gray-600">Client Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Signature Process Section -->
+        <section class="py-32 gradient-light relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-navy rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-navy-light rounded-full blur-3xl"></div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-24">
+                    <div class="inline-block mb-6">
+                        <div class="w-20 h-20 gradient-navy rounded-full flex items-center justify-center mx-auto mb-4 elegant-shadow">
+                            <i data-lucide="diamond" class="w-10 h-10 text-white"></i>
+                        </div>
+                    </div>
+                    <h2 class="text-6xl md:text-7xl font-bold text-gradient mb-8">Our Signature Process</h2>
+                    <p class="text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                        A meticulously crafted journey from discovery to ownership, designed for the most discerning clientele seeking perfection in every detail.
+                    </p>
+                </div>
+                
+                <div class="relative">
+                    <!-- Connection Lines -->
+                    <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-1 gradient-navy opacity-20 transform -translate-y-1/2 rounded-full"></div>
+                    
+                    <div class="grid lg:grid-cols-4 gap-12 lg:gap-8">
+                        <div class="floating-card text-center group reveal-animation stagger-1">
+                            <div class="relative mb-10">
+                                <div class="w-36 h-36 gradient-navy rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-500 elegant-shadow">
+                                    <i data-lucide="search" class="w-18 h-18 text-white" style="width: 4.5rem; height: 4.5rem;"></i>
+                                </div>
+                                <div class="absolute -top-3 -right-3 w-14 h-14 bg-white border-2 border-navy rounded-full flex items-center justify-center text-navy font-bold text-2xl shadow-lg">1</div>
+                            </div>
+                            <h3 class="text-3xl font-bold text-navy mb-6">Discovery</h3>
+                            <p class="text-gray-600 leading-relaxed text-lg">Comprehensive consultation to understand your vision, lifestyle preferences, and investment aspirations with personalized attention.</p>
+                            <div class="mt-8 flex justify-center">
+                                <div class="w-24 h-2 gradient-navy rounded-full"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card text-center group reveal-animation stagger-2" style="animation-delay: 1s;">
+                            <div class="relative mb-10">
+                                <div class="w-36 h-36 bg-white border-4 border-navy rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-500 elegant-shadow">
+                                    <i data-lucide="map" class="w-18 h-18 text-navy" style="width: 4.5rem; height: 4.5rem;"></i>
+                                </div>
+                                <div class="absolute -top-3 -right-3 w-14 h-14 gradient-navy rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-lg">2</div>
+                            </div>
+                            <h3 class="text-3xl font-bold text-navy mb-6">Curation</h3>
+                            <p class="text-gray-600 leading-relaxed text-lg">Handpicked selection of exceptional properties that align perfectly with your unique requirements and exceed expectations.</p>
+                            <div class="mt-8 flex justify-center">
+                                <div class="w-24 h-2 bg-white border-2 border-navy rounded-full"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card text-center group reveal-animation stagger-3" style="animation-delay: 2s;">
+                            <div class="relative mb-10">
+                                <div class="w-36 h-36 gradient-navy rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-500 elegant-shadow">
+                                    <i data-lucide="eye" class="w-18 h-18 text-white" style="width: 4.5rem; height: 4.5rem;"></i>
+                                </div>
+                                <div class="absolute -top-3 -right-3 w-14 h-14 bg-white border-2 border-navy rounded-full flex items-center justify-center text-navy font-bold text-2xl shadow-lg">3</div>
+                            </div>
+                            <h3 class="text-3xl font-bold text-navy mb-6">Experience</h3>
+                            <p class="text-gray-600 leading-relaxed text-lg">Private viewings with detailed insights, architectural expertise, and personalized attention to every luxurious detail.</p>
+                            <div class="mt-8 flex justify-center">
+                                <div class="w-24 h-2 gradient-navy rounded-full"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card text-center group reveal-animation" style="animation-delay: 3s;">
+                            <div class="relative mb-10">
+                                <div class="w-36 h-36 bg-white border-4 border-navy rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-500 elegant-shadow">
+                                    <i data-lucide="key" class="w-18 h-18 text-navy" style="width: 4.5rem; height: 4.5rem;"></i>
+                                </div>
+                                <div class="absolute -top-3 -right-3 w-14 h-14 gradient-navy rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-lg">4</div>
+                            </div>
+                            <h3 class="text-3xl font-bold text-navy mb-6">Acquisition</h3>
+                            <p class="text-gray-600 leading-relaxed text-lg">Seamless transaction management with white-glove service, expert negotiation, and flawless execution from offer to keys.</p>
+                            <div class="mt-8 flex justify-center">
+                                <div class="w-24 h-2 bg-white border-2 border-navy rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Premium Services Section -->
+        <section id="services" class="py-32 bg-white relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-20">
+                    <div class="inline-block mb-8">
+                        <div class="w-24 h-24 gradient-navy rounded-full flex items-center justify-center mx-auto mb-4 elegant-shadow">
+                            <i data-lucide="award" class="w-12 h-12 text-white"></i>
+                        </div>
+                    </div>
+                    <h2 class="text-6xl md:text-7xl font-bold text-gradient mb-8">Premium Services</h2>
+                    <p class="text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                        Comprehensive real estate solutions tailored for luxury property transactions and sophisticated investment opportunities.
+                    </p>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-10">
+                    <div class="card-hover premium-card p-12 rounded-3xl hover:shadow-2xl transition-all duration-500 group">
+                        <div class="relative mb-8">
+                            <div class="w-24 h-24 gradient-navy rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                <i data-lucide="home" class="w-12 h-12 text-white"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-3xl font-bold text-navy mb-6">Luxury Sales</h3>
+                        <p class="text-gray-600 leading-relaxed text-lg mb-8">
+                            Exclusive representation for high-end residential properties with personalized marketing strategies, professional photography, and white-glove service throughout the entire process.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Professional staging & photography</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Targeted marketing campaigns</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Exclusive buyer network access</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-hover premium-card p-12 rounded-3xl hover:shadow-2xl transition-all duration-500 group">
+                        <div class="relative mb-8">
+                            <div class="w-24 h-24 bg-white border-4 border-navy rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                <i data-lucide="trending-up" class="w-12 h-12 text-navy"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-3xl font-bold text-navy mb-6">Investment Advisory</h3>
+                        <p class="text-gray-600 leading-relaxed text-lg mb-8">
+                            Strategic investment guidance for portfolio diversification and wealth building through premium real estate assets with comprehensive market analysis and risk assessment.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Market trend analysis</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">ROI optimization strategies</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Portfolio diversification</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-hover premium-card p-12 rounded-3xl hover:shadow-2xl transition-all duration-500 group">
+                        <div class="relative mb-8">
+                            <div class="w-24 h-24 gradient-navy rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                <i data-lucide="key" class="w-12 h-12 text-white"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-3xl font-bold text-navy mb-6">Property Management</h3>
+                        <p class="text-gray-600 leading-relaxed text-lg mb-8">
+                            Full-service property management for luxury estates, ensuring optimal maintenance, tenant relations, and maximum returns on your valuable real estate investments.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">24/7 maintenance support</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Premium tenant screening</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-navy"></i>
+                                <span class="text-gray-700">Financial reporting & analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Market Intelligence Section -->
+        <section class="py-32 gradient-navy relative overflow-hidden">
+            <div class="absolute inset-0">
+                <div class="absolute top-20 left-20 w-80 h-80 bg-white/10 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-20 w-96 h-96 bg-navy-accent/20 rounded-full blur-3xl"></div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <div>
+                        <div class="mb-8">
+                            <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-6 elegant-shadow">
+                                <i data-lucide="bar-chart-3" class="w-10 h-10 text-navy"></i>
+                            </div>
+                        </div>
+                        <h2 class="text-6xl md:text-7xl font-bold text-white mb-10">Market Intelligence</h2>
+                        <p class="text-2xl text-white/90 mb-12 leading-relaxed">
+                            Stay ahead with our proprietary market analysis and exclusive insights into luxury real estate trends, powered by cutting-edge technology and decades of expertise.
+                        </p>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-start space-x-6 group">
+                                <div class="w-18 h-18 bg-white/20 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-white/30 transition-colors duration-300 border border-white/30">
+                                    <i data-lucide="trending-up" class="w-10 h-10 text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-semibold text-white mb-3">Real-Time Analytics</h3>
+                                    <p class="text-white/80 text-lg leading-relaxed">Live market data and predictive modeling for informed investment decisions with AI-powered insights and trend forecasting.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-6 group">
+                                <div class="w-18 h-18 bg-white/20 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-white/30 transition-colors duration-300 border border-white/30">
+                                    <i data-lucide="globe" class="w-10 h-10 text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-semibold text-white mb-3">Global Network</h3>
+                                    <p class="text-white/80 text-lg leading-relaxed">Access to international luxury markets and exclusive off-market opportunities through our worldwide network of premium partners.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-6 group">
+                                <div class="w-18 h-18 bg-white/20 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-white/30 transition-colors duration-300 border border-white/30">
+                                    <i data-lucide="shield" class="w-10 h-10 text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-semibold text-white mb-3">Risk Assessment</h3>
+                                    <p class="text-white/80 text-lg leading-relaxed">Comprehensive due diligence and investment risk evaluation with detailed financial modeling and market volatility analysis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <img 
+                             src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/market-analytics-dashboard/fe41ee140c_0.png"
+                             alt="Market analytics dashboard showing luxury real estate trends"
+                             class="w-full rounded-3xl shadow-2xl object-cover card-hover elegant-shadow block rounded-lg"
+                             width="600" height="400" loading="lazy" decoding="async" style="aspect-ratio:600/400;">
+                        <div class="absolute -bottom-8 -right-8 w-40 h-40 bg-white/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -top-8 -left-8 w-32 h-32 bg-navy-accent/30 rounded-full blur-3xl"></div>
+                        <div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-navy-accent/10 rounded-3xl"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Beyond Real Estate Section -->
+        <section class="py-32 gradient-light relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-24">
+                    <div class="inline-block mb-8">
+                        <div class="w-24 h-24 bg-white border-4 border-navy rounded-full flex items-center justify-center mx-auto mb-4 elegant-shadow">
+                            <i data-lucide="sparkles" class="w-12 h-12 text-navy"></i>
+                        </div>
+                    </div>
+                    <h2 class="text-6xl md:text-7xl font-bold text-gradient mb-8">Beyond Real Estate</h2>
+                    <p class="text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                        Curating complete luxury lifestyle experiences that complement your property investment and elevate your way of living.
+                    </p>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-10">
+                    <div class="group relative overflow-hidden rounded-3xl card-hover elegant-shadow">
+                        <img 
+                             src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/yacht-charter-luxury/215413c790_0.png"
+                             alt="Luxury yacht charter services"
+                             class="w-full h-96 object-cover group-hover:scale-110 transition-transform duration-700 block rounded-lg"
+                             width="400" height="300" loading="lazy" decoding="async" style="aspect-ratio:400/300;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent"></div>
+                        <div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="absolute bottom-8 left-8 right-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mr-4 elegant-shadow">
+                                    <i data-lucide="anchor" class="w-7 h-7 text-navy"></i>
+                                </div>
+                                <h3 class="text-3xl font-bold text-white">Yacht Charters</h3>
+                            </div>
+                            <p class="text-white/90 text-lg leading-relaxed">Exclusive access to luxury yacht charters and maritime experiences with world-class amenities and personalized service.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative overflow-hidden rounded-3xl card-hover elegant-shadow">
+                        <img 
+                             src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/private-aviation-luxury/d67fd5ebec_0.png"
+                             alt="Private aviation services"
+                             class="w-full h-96 object-cover group-hover:scale-110 transition-transform duration-700 block rounded-lg"
+                             width="400" height="300" loading="lazy" decoding="async" style="aspect-ratio:400/300;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent"></div>
+                        <div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="absolute bottom-8 left-8 right-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 gradient-navy rounded-full flex items-center justify-center mr-4 elegant-shadow">
+                                    <i data-lucide="plane" class="w-7 h-7 text-white"></i>
+                                </div>
+                                <h3 class="text-3xl font-bold text-white">Private Aviation</h3>
+                            </div>
+                            <p class="text-white/90 text-lg leading-relaxed">Seamless travel solutions with our private jet partnerships, offering unparalleled comfort and convenience worldwide.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative overflow-hidden rounded-3xl card-hover elegant-shadow">
+                        <img 
+                             src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/concierge-services-luxury/3ae782ce72_0.png"
+                             alt="Luxury concierge services"
+                             class="w-full h-96 object-cover group-hover:scale-110 transition-transform duration-700 block rounded-lg"
+                             width="400" height="300" loading="lazy" decoding="async" style="aspect-ratio:400/300;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent"></div>
+                        <div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="absolute bottom-8 left-8 right-8">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mr-4 elegant-shadow">
+                                    <i data-lucide="bell-ring" class="w-7 h-7 text-navy"></i>
+                                </div>
+                                <h3 class="text-3xl font-bold text-white">Concierge Services</h3>
+                            </div>
+                            <p class="text-white/90 text-lg leading-relaxed">24/7 lifestyle management and personalized assistance for all your luxury needs and exclusive experiences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Virtual Reality Tours Section -->
+        <section class="py-32 gradient-navy relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="relative">
+                        <img 
+                             src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/vr-property-experience/062f90bdb1_0.png"
+                             alt="Virtual reality property viewing experience"
+                             class="w-full rounded-3xl shadow-2xl object-cover card-hover elegant-shadow block rounded-lg"
+                             width="600" height="400" loading="lazy" decoding="async" style="aspect-ratio:600/400;">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-navy-accent/20 rounded-3xl"></div>
+                        <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-white/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -top-10 -left-10 w-40 h-40 bg-navy-accent/30 rounded-full blur-3xl"></div>
+                    </div>
+                    
+                    <div>
+                        <div class="mb-8">
+                            <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center mb-6 elegant-shadow">
+                                <i data-lucide="glasses" class="w-12 h-12 text-navy"></i>
+                            </div>
+                        </div>
+                        <h2 class="text-6xl md:text-7xl font-bold text-white mb-10">Virtual Reality Tours</h2>
+                        <p class="text-2xl text-white/90 mb-12 leading-relaxed">
+                            Experience properties like never before with our cutting-edge VR technology. Walk through luxury homes from anywhere in the world with unprecedented detail and immersion.
+                        </p>
+                        
+                        <div class="space-y-6 mb-12">
+                            <div class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                    <i data-lucide="check" class="w-6 h-6 text-navy"></i>
+                                </div>
+                                <span class="text-white/90 text-lg">Immersive 360° property exploration with photorealistic detail</span>
+                            </div>
+                            <div class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                    <i data-lucide="check" class="w-6 h-6 text-navy"></i>
+                                </div>
+                                <span class="text-white/90 text-lg">Interactive room customization and furniture placement</span>
+                            </div>
+                            <div class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                    <i data-lucide="check" class="w-6 h-6 text-navy"></i>
+                                </div>
+                                <span class="text-white/90 text-lg">Real-time architectural modifications and design options</span>
+                            </div>
+                            <div class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 elegant-shadow">
+                                    <i data-lucide="check" class="w-6 h-6 text-navy"></i>
+                                </div>
+                                <span class="text-white/90 text-lg">Multi-property comparison in virtual environments</span>
+                            </div>
+                        </div>
+                        
+                        <button class="bg-white text-navy px-12 py-6 rounded-2xl font-bold text-xl hover:scale-105 transition-all duration-300 elegant-shadow">
+                            Book VR Experience
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Featured Properties Section -->
+        <section id="properties" class="py-32 bg-white relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-20">
+                    <div class="inline-block mb-8">
+                        <div class="w-24 h-24 gradient-navy rounded-full flex items-center justify-center mx-auto mb-4 elegant-shadow">
+                            <i data-lucide="building" class="w-12 h-12 text-white"></i>
+                        </div>
+                    </div>
+                    <h2 class="text-6xl md:text-7xl font-bold text-gradient mb-8">Featured Properties</h2>
+                    <p class="text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                        Discover our handpicked selection of extraordinary properties in the most prestigious locations worldwide.
+                    </p>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-10">
+                    <div class="premium-card rounded-3xl overflow-hidden hover:shadow-2xl transition-all duration-500 group card-hover">
+                        <div class="relative overflow-hidden">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/property-1/e9ae12c8c0_0.png" 
+                                 alt="Modern luxury penthouse with city views" 
+                                 class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                                 width="600" height="400" loading="lazy" decoding="async"
+                                 style="aspect-ratio:600/400;">
+                            <div class="absolute top-4 right-4 gradient-navy text-white px-4 py-2 rounded-full text-sm font-bold elegant-shadow">
+                                EXCLUSIVE
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex justify-between items-start mb-6">
+                                <h3 class="text-2xl font-bold text-navy">Manhattan Penthouse</h3>
+                                <span class="text-navy font-bold text-2xl">$8.5M</span>
+                            </div>
+                            <div class="flex items-center space-x-6 mb-6 text-gray-600">
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="bed" class="w-5 h-5"></i>
+                                    <span>4 bed</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="bath" class="w-5 h-5"></i>
+                                    <span>3 bath</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="maximize" class="w-5 h-5"></i>
+                                    <span>3,200 sq ft</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed mb-6">Stunning penthouse with panoramic city views and premium finishes in the heart of Manhattan's most prestigious district.</p>
+                            <button class="w-full gradient-navy text-white py-4 rounded-xl font-semibold hover:scale-105 transition-transform duration-300 elegant-shadow">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card rounded-3xl overflow-hidden hover:shadow-2xl transition-all duration-500 group card-hover">
+                        <div class="relative overflow-hidden">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/property-2/55dcf0bfef_0.png" 
+                                 alt="Luxury beachfront villa with infinity pool" 
+                                 class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                                 width="600" height="400" loading="lazy" decoding="async"
+                                 style="aspect-ratio:600/400;">
+                            <div class="absolute top-4 right-4 bg-white text-navy px-4 py-2 rounded-full text-sm font-bold elegant-shadow">
+                                OCEANFRONT
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex justify-between items-start mb-6">
+                                <h3 class="text-2xl font-bold text-navy">Malibu Beach Villa</h3>
+                                <span class="text-navy font-bold text-2xl">$12.8M</span>
+                            </div>
+                            <div class="flex items-center space-x-6 mb-6 text-gray-600">
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="bed" class="w-5 h-5"></i>
+                                    <span>5 bed</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="bath" class="w-5 h-5"></i>
+                                    <span>3 bath</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="maximize" class="w-5 h-5"></i>
+                                    <span>4,800 sq ft</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed mb-6">Oceanfront estate with private beach access, infinity pool, and breathtaking sunset views over the Pacific Ocean.</p>
+                            <button class="w-full bg-white border-2 border-navy text-navy py-4 rounded-xl font-semibold hover:scale-105 transition-transform duration-300 elegant-shadow">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card rounded-3xl overflow-hidden hover:shadow-2xl transition-all duration-500 group card-hover">
+                        <div class="relative overflow-hidden">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/user_generate/a05f7493-5abc-4a7d-98f2-e32e8185520f/a05f7493-5abc-4a7d-98f2-e32e8185520f/property-3/df60f697d6_0.png" 
+                                 alt="Contemporary luxury home with modern architecture" 
+                                 class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                                 width="600" height="400" loading="lazy" decoding="async"
+                                 style="aspect-ratio:600/400;">
+                            <div class="absolute top-4 right-4 gradient-navy text-white px-4 py-2 rounded-full text-sm font-bold elegant-shadow">
+                                SMART HOME
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex justify-between items-start mb-6">
+                                <h3 class="text-2xl font-bold text-navy">Beverly Hills Estate</h3>
+                                <span class="text-navy font-bold text-2xl">$15.2M</span>
+                            </div>
+                            <div class="flex items-center space-x-6 mb-6 text-gray-600">
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="bed" class="w-5 h-5"></i>
+                                    <span>6 bed</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="bath" class="w-5 h-5"></i>
+                                    <span>7 bath</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i data-lucide="maximize" class="w-5 h-5"></i>
+                                    <span>6,500 sq ft</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed mb-6">Architectural masterpiece with smart home technology, wine cellar, and resort-style amenities in prestigious Beverly Hills.</p>
+                            <button class="w-full gradient-navy text-white py-4 rounded-xl font-semibold hover:scale-105 transition-transform duration-300 elegant-shadow">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-16">
+                    <button class="gradient-navy text-white px-12 py-6 rounded-2xl font-bold text-xl hover:scale-105 transition-all duration-300 elegant-shadow">
+                        View All Properties
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Prestige Circle Section -->
+        <section class="py-32 gradient-navy relative overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <div class="mb-16">
+                    <div class="w-28 h-28 bg-white rounded-full flex items-center justify-center mx-auto mb-8 elegant-shadow">
+                        <i data-lucide="crown" class="w-14 h-14 text-navy"></i>
+                    </div>
+                    <h2 class="text-6xl md:text-7xl font-bold text-white mb-8">Prestige Circle</h2>
+                    <p class="text-2xl text-white/90 mb-12 max-w-3xl mx-auto leading-relaxed">
+                        Join our exclusive membership program for VIP access to off-market properties, private events, and premium services reserved for our most valued clients.
+                    </p>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-10 mb-16">
+                    <div class="bg-white/10 backdrop-blur-sm p-12 rounded-3xl border border-white/20 hover:border-white/40 card-hover elegant-shadow">
+                        <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 elegant-shadow">
+                            <i data-lucide="lock" class="w-12 h-12 text-navy"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Exclusive Access</h3>
+                        <p class="text-white/80 text-lg leading-relaxed">First look at premium listings before they hit the market, with priority viewing appointments and insider information.</p>
+                    </div>
+                    
+                    <div class="bg-white/10 backdrop-blur-sm p-12 rounded-3xl border border-white/20 hover:border-white/40 card-hover elegant-shadow">
+                        <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 elegant-shadow">
+                            <i data-lucide="users" class="w-12 h-12 text-navy"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Private Events</h3>
+                        <p class="text-white/80 text-lg leading-relaxed">Invitation-only networking events, property showcases, and exclusive gatherings with industry leaders and fellow members.</p>
+                    </div>
+                    
+                    <div class="bg-white/10 backdrop-blur-sm p-12 rounded-3xl border border-white/20 hover:border-white/40 card-hover elegant-shadow">
+                        <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 elegant-shadow">
+                            <i data-lucide="star" class="w-12 h-12 text-navy"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Concierge Service</h3>
+                        <p class="text-white/80 text-lg leading-relaxed">Dedicated support for all your luxury lifestyle needs, from property management to travel arrangements and beyond.</p>
+                    </div>
+                </div>
+                
+                <button class="bg-white text-navy px-12 py-6 rounded-2xl font-bold text-xl hover:scale-105 transition-all duration-300 elegant-shadow">
+                    Apply for Membership
+                </button>
+            </div>
+        </section>
+
+        <!-- Enhanced Client Testimonials Section -->
+        <section class="py-32 bg-white relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-20">
+                    <div class="inline-block mb-8">
+                        <div class="w-24 h-24 bg-white border-4 border-navy rounded-full flex items-center justify-center mx-auto mb-4 elegant-shadow">
+                            <i data-lucide="quote" class="w-12 h-12 text-navy"></i>
+                        </div>
+                    </div>
+                    <h2 class="text-6xl md:text-7xl font-bold text-gradient mb-8">Client Testimonials</h2>
+                    <p class="text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                        Hear from our satisfied clients about their exceptional real estate experiences and successful property investments.
+                    </p>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-10">
+                    <div class="premium-card p-12 rounded-3xl hover:shadow-2xl transition-all duration-500 card-hover">
+                        <div class="flex items-center mb-8">
+                            <div class="w-18 h-18 gradient-navy rounded-full flex items-center justify-center mr-6 elegant-shadow">
+                                <i data-lucide="user" class="w-10 h-10 text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-navy text-xl">Sarah Johnson</div>
+                                <div class="text-gray-600">CEO, Tech Innovations</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed text-lg mb-6">
+                            "Prestige Estates exceeded all expectations. Their attention to detail and market expertise helped us find the perfect luxury home for our family. The entire process was seamless and professional."
+                        </p>
+                        <div class="flex text-navy">
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card p-12 rounded-3xl hover:shadow-2xl transition-all duration-500 card-hover">
+                        <div class="flex items-center mb-8">
+                            <div class="w-18 h-18 bg-white border-4 border-navy rounded-full flex items-center justify-center mr-6 elegant-shadow">
+                                <i data-lucide="user" class="w-10 h-10 text-navy"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-navy text-xl">Michael Chen</div>
+                                <div class="text-gray-600">Investment Banker</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed text-lg mb-6">
+                            "The investment advisory service was invaluable. They identified properties with exceptional growth potential and guided us through every step with unparalleled expertise and market insight."
+                        </p>
+                        <div class="flex text-navy">
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card p-12 rounded-3xl hover:shadow-2xl transition-all duration-500 card-hover">
+                        <div class="flex items-center mb-8">
+                            <div class="w-18 h-18 gradient-navy rounded-full flex items-center justify-center mr-6 elegant-shadow">
+                                <i data-lucide="user" class="w-10 h-10 text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-navy text-xl">Emma Rodriguez</div>
+                                <div class="text-gray-600">Entertainment Executive</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed text-lg mb-6">
+                            "Professional, discreet, and incredibly knowledgeable. They made selling our Beverly Hills estate seamless and achieved above asking price with their strategic marketing approach."
+                        </p>
+                        <div class="flex text-navy">
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 gradient-navy">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Find Your Dream Property?</h2>
+                <p class="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
+                    Let our expert team guide you through your luxury real estate journey. Schedule a private consultation today.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-navy px-8 py-4 rounded-lg font-semibold text-lg white-glow transition-all duration-300 hover:bg-gray-50 hover:scale-105">
+                        Schedule Consultation
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-navy transition-all duration-300">
+                        Browse Properties
+                    </button>
+                </div>
+                <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-8 text-white/70">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        <span>+1 (555) PRESTIGE</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                        <span>luxury@prestigeestates.com</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        <span>Beverly Hills, CA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-navy/10 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 gradient-navy rounded-xl flex items-center justify-center elegant-shadow">
+                            <i data-lucide="crown" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-navy">Prestige Estates</span>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Exceptional luxury real estate services for discerning clients seeking premium properties and investment opportunities.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-navy font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="#" class="hover:text-navy transition-colors">Luxury Sales</a></li>
+                        <li><a href="#" class="hover:text-navy transition-colors">Investment Advisory</a></li>
+                        <li><a href="#" class="hover:text-navy transition-colors">Property Management</a></li>
+                        <li><a href="#" class="hover:text-navy transition-colors">Market Analysis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-navy font-semibold mb-4">Locations</h4>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="#" class="hover:text-navy transition-colors">Beverly Hills</a></li>
+                        <li><a href="#" class="hover:text-navy transition-colors">Manhattan</a></li>
+                        <li><a href="#" class="hover:text-navy transition-colors">Malibu</a></li>
+                        <li><a href="#" class="hover:text-navy transition-colors">The Hamptons</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-navy font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-navy hover:text-white transition-all duration-300">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-navy hover:text-white transition-all duration-300">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-navy hover:text-white transition-all duration-300">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-600 text-sm">
+                        Subscribe to our newsletter for exclusive property listings and market insights.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-navy/10 mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center">
+                <p class="text-gray-600 text-sm">© 2024 Prestige Estates. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 sm:mt-0">
+                    <a href="#" class="text-gray-600 hover:text-navy text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-600 hover:text-navy text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-600 hover:text-navy text-sm transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
